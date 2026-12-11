@@ -1,0 +1,6 @@
+{
+  "name": "Val d’Or — Tir à l’arc 3D",
+  "description": "Simulation de tir à l’arc en 3D avec physique balistique, gravité, vent dynamique, aperçu de trajectoire et progression par manches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
